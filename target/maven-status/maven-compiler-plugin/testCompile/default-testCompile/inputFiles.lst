@@ -1,2 +1,2 @@
-/Users/donghwan/Documents/GitHub/keycloak-ip/src/test/java/com/example/keycloak/authenticator/IpBasedAuthenticatorFactoryTest.java
-/Users/donghwan/Documents/GitHub/keycloak-ip/src/test/java/com/example/keycloak/util/IpMatcherTest.java
+/Users/donghwan/Documents/GitHub/donghwan/keycloak-ip-authenticator/src/test/java/com/example/keycloak/authenticator/IpBasedAuthenticatorFactoryTest.java
+/Users/donghwan/Documents/GitHub/donghwan/keycloak-ip-authenticator/src/test/java/com/example/keycloak/util/IpMatcherTest.java

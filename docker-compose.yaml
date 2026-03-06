@@ -42,6 +42,8 @@ services:
 
       # Logging
       KC_LOG_LEVEL: INFO
+      # Health endpoints (required for /health/ready)
+      KC_HEALTH_ENABLED: "true"
     volumes:
       # Mount the custom authenticator JAR
       - ./target/keycloak-ip-authenticator-1.0.0.jar:/opt/keycloak/providers/keycloak-ip-authenticator-1.0.0.jar:ro
@@ -58,7 +60,7 @@ services:
       - start-dev
       - --import-realm
     healthcheck:
-      test: ["CMD-SHELL", "exec 3<>/dev/tcp/localhost/8080 && echo -e 'GET /health/ready HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n' >&3 && cat <&3 | grep -q '200 OK'"]
+      test: ["CMD-SHELL", "bash -c \"exec 3<>/dev/tcp/localhost/8080 && echo -e 'GET /health/ready HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n' >&3 && cat <&3 | grep -q '200 OK'\""]
       interval: 10s
       timeout: 5s
       retries: 30
