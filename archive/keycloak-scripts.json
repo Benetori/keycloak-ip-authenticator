@@ -1,0 +1,9 @@
+{
+  "authenticators": [
+    {
+      "name": "IP-Based Access Control",
+      "fileName": "ip-authenticator.js",
+      "description": "Authenticator that validates user IP address against allowed IPs stored in user attributes. Supports exact IP matching and CIDR ranges."
+    }
+  ]
+}

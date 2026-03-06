@@ -1,0 +1,8 @@
+com/example/keycloak/util/IpMatcherTest.class
+com/example/keycloak/util/IpMatcherTest$ExactIpMatching.class
+com/example/keycloak/util/IpMatcherTest$CidrRangeMatching.class
+com/example/keycloak/util/IpMatcherTest$Ipv6Support.class
+com/example/keycloak/authenticator/IpBasedAuthenticatorFactoryTest.class
+com/example/keycloak/util/IpMatcherTest$EdgeCasesAndErrorHandling.class
+com/example/keycloak/util/IpMatcherTest$MixedIpAndCidrMatching.class
+com/example/keycloak/util/IpMatcherTest$RealWorldScenarios.class

@@ -1,0 +1,3 @@
+com/example/keycloak/authenticator/IpBasedAuthenticator.class
+com/example/keycloak/authenticator/IpBasedAuthenticatorFactory.class
+com/example/keycloak/util/IpMatcher.class
