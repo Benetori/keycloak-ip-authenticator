@@ -114,25 +114,63 @@
           "requirement": "ALTERNATIVE",
           "priority": 10,
           "userSetupAllowed": false,
-          "autheticatorFlow": false
+          "authenticatorFlow": false
         },
         {
           "authenticator": "auth-username-password-form",
           "requirement": "REQUIRED",
           "priority": 20,
           "userSetupAllowed": false,
-          "autheticatorFlow": false
+          "authenticatorFlow": false
         },
         {
           "authenticator": "ip-based-authenticator",
           "requirement": "REQUIRED",
           "priority": 30,
           "userSetupAllowed": false,
-          "autheticatorFlow": false
+          "authenticatorFlow": false
+        }
+      ]
+    },
+    {
+      "alias": "direct-grant-with-ip",
+      "description": "Direct grant flow with IP-based access control",
+      "providerId": "basic-flow",
+      "topLevel": true,
+      "builtIn": false,
+      "authenticationExecutions": [
+        {
+          "authenticator": "direct-grant-validate-username",
+          "requirement": "REQUIRED",
+          "priority": 10,
+          "userSetupAllowed": false,
+          "authenticatorFlow": false
+        },
+        {
+          "authenticator": "direct-grant-validate-password",
+          "requirement": "REQUIRED",
+          "priority": 20,
+          "userSetupAllowed": false,
+          "authenticatorFlow": false
+        },
+        {
+          "authenticator": "ip-based-authenticator",
+          "requirement": "REQUIRED",
+          "priority": 30,
+          "userSetupAllowed": false,
+          "authenticatorFlow": false
+        },
+        {
+          "authenticator": "direct-grant-validate-otp",
+          "requirement": "DISABLED",
+          "priority": 40,
+          "userSetupAllowed": false,
+          "authenticatorFlow": false
         }
       ]
     }
   ],
 
-  "browserFlow": "browser-with-ip"
+  "browserFlow": "browser-with-ip",
+  "directGrantFlow": "direct-grant-with-ip"
 }
